@@ -3,3 +3,5 @@
 *.lst
 *.obj
 *.bak
+test_m*.asm
+test_m*.com
