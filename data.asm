@@ -1,0 +1,1 @@
+; Shared: Global variables like player_x, cam_x, score, lives
