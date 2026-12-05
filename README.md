@@ -7,9 +7,9 @@ Dr. Belal Hashmi's chapters 1-10.
 ## Team and modules
 | Member | Roll no. | Modules | Files (src/) |
 |---|---|---|---|
-| Member 1 (Mujeeb) | 25F-XXXX | 1, 2, 3, 6, 13 | mario.asm, defs.asm, data.asm, video.asm, map.asm, level.asm, camera.asm, score.asm, hud.asm |
-| Member 2 (Abdul Mueez) | 25F-XXXX | 4, 5, 7, 8, 14 | art.asm, sprites.asm, framebuf.asm, keyboard.asm, timer.asm, drawworld.asm, states.asm |
-| Member 3 (Irhma) | 25F-XXXX | 9, 10, 11, 12, 15 | player.asm, collision.asm, enemydata.asm, enemies.asm, blocks.asm, reset.asm |
+| Member 1 (Mujeeb) | 25F-3031 | 1, 2, 3, 6, 13 | mario.asm, defs.asm, data.asm, video.asm, map.asm, level.asm, camera.asm, score.asm, hud.asm |
+| Member 2 (Abdul Mueez) | 25F-3100 | 4, 5, 7, 8, 14 | art.asm, sprites.asm, framebuf.asm, keyboard.asm, timer.asm, drawworld.asm, states.asm |
+| Member 3 (Irhma) | 25F-3075 | 9, 10, 11, 12, 15 | player.asm, collision.asm, enemydata.asm, enemies.asm, blocks.asm, reset.asm |
 
 The program is one .COM, built from `mario.asm` which `%include`s the files in `src/`.
 The order of the `%include` lines in `mario.asm` must not be changed.
