@@ -1,1 +1,0 @@
-;Student 3: Modules 11–13 — Enemies, Shells, Blocks, Coins, Score/HUD
