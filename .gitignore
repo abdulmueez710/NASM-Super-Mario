@@ -4,4 +4,4 @@
 *.obj
 *.bak
 test_m*.asm
-test_m*.com
+test_m*.com.vs/
